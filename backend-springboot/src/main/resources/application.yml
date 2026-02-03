@@ -1,0 +1,22 @@
+server:
+  address: 192.168.100.41
+  port: 3000
+  compression:
+    enabled: false
+
+spring:
+  application:
+    name: uber
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/uber_db?useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+

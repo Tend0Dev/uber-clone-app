@@ -1,0 +1,22 @@
+package com.tendo.uber.dto.user;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+import com.tendo.uber.dto.role.RoleDTO;
+import lombok.Data;
+
+import java.util.List;
+
+@Data
+public class UserResponse {
+    public Long id;
+    public String name;
+    public String lastname;
+    public String email;
+    public String phone;
+    public String image;
+
+    @JsonProperty("notification_token")
+    public String notificationToken;
+
+    List<RoleDTO> roles;
+}
